@@ -1,6 +1,5 @@
-// Konfigurasi fallback untuk deployment yang tidak memasang Environment Variables.
-// Isi FONNTE_API_TOKEN dengan token API Fonnte milik Anda sebelum deployment.
+// Secrets must be configured in hosting Environment Variables, never committed to source control.
 module.exports = {
-  FONNTE_API_TOKEN: 'EFLkpC9QVhgBSHNcNwZX',
-  FONNTE_OWNER_NUMBERS: '6285143569870'
+  FONNTE_API_TOKEN: '',
+  FONNTE_OWNER_NUMBERS: ''
 };
